@@ -73,8 +73,8 @@ MIDDLEWARE = [
 CORS_ALLOWED_ORIGINS = [
     'http://localhost:5173', #frontend puerto de vite/react
     'http://127.0.0.1:5173',
-    "http://207.180.247.39:5173",
-    "https://207.180.247.39:5173", #Producción
+    "http://207.180.247.39:5175",
+    "https://207.180.247.39:5175", #Producción
     "https://muxonity.com", #Producción
     "http://muxonity.com", #Producción
     "http://www.muxonity.com", #Producción
@@ -104,6 +104,8 @@ WSGI_APPLICATION = 'hotel.wsgi.application'
 #----- CSRF Protection -----
 CSRF_TRUSTED_ORIGINS = [
     'https://api.muxonity.com', #produccion
+    'http://207.180.247.39:5175', #desarrollo
+    'https://207.180.247.39:5175', #desarrollo
 ]
 
 

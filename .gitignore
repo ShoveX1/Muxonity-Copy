@@ -1,0 +1,34 @@
+# --- SISTEMA Y ENTORNOS ---
+.DS_Store
+.env
+.env.*
+venv/
+.venv/
+env/
+
+# --- DOCKER (¡Muy Importante!) ---
+postgres_data/
+postgres_data
+
+# --- PYTHON / DJANGO ---
+__pycache__/
+*.py[cod]
+*.sqlite3
+# Ignorar configuraciones locales del backend
+backend/.env
+backend/staticfiles/
+backend/media/
+
+# --- FRONTEND (Node/React) ---
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+*-debug.log*
+yarn-error.log*
+
+# --- IDEs ---
+.vscode/
+.idea/

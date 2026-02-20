@@ -15,7 +15,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY . /backend/
 
 # Exponer el puerto
-EXPOSE 8001
+EXPOSE 8002
 
 # Comando para correr Django (OJO: 0.0.0.0 es vital en Docker)
-CMD ["sh", "-c", "python manage.py migrate && python manage.py collectstatic --noinput && gunicorn hotel.wsgi:application --bind 0.0.0.0:8001 --workers 3"]
+CMD ["sh", "-c", "python manage.py migrate && python manage.py collectstatic --noinput && gunicorn hotel.wsgi:application --bind 0.0.0.0:8002 --workers 3"]
